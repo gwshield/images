@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-11-30T06:10:47Z",
+  "last_updated": "2026-11-30T06:11:00Z",
   "images": {
     "traefik:v3.6.9": {
       "name": "traefik",
@@ -1432,11 +1432,11 @@
       "promoted_at": "2026-04-10T10:37:42Z",
       "scan": {
         "status": "findings",
-        "total": 893,
+        "total": 1155,
         "critical": 32,
-        "high": 861,
+        "high": 1123,
         "scanner": "trivy",
-        "scanned_at": "2026-10-26T06:13:14Z"
+        "scanned_at": "2026-11-30T06:10:46Z"
       }
     },
     "php:v8.4-fpm": {
