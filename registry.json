@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-11-30T06:07:25Z",
+  "last_updated": "2026-11-30T06:07:57Z",
   "images": {
     "traefik:v3.6.9": {
       "name": "traefik",
@@ -410,11 +410,11 @@
       "promoted_at": "2026-04-10T06:11:10Z",
       "scan": {
         "status": "findings",
-        "total": 480,
+        "total": 482,
         "critical": 2,
-        "high": 478,
+        "high": 480,
         "scanner": "trivy",
-        "scanned_at": "2026-11-23T06:08:12Z"
+        "scanned_at": "2026-11-30T06:07:47Z"
       }
     },
     "go-builder:v1.24-dev": {
