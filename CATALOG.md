@@ -143,7 +143,7 @@ ENTRYPOINT ["/myapp"]
 |---|---|---|---|---|---|
 | `ghcr.io/gwshield/go-builder:v1.24` | `v1.24` | standard | `23dbfafe6e00` | 482 findings (2 critical, 480 high) | 2026-04-10 |
 | `ghcr.io/gwshield/go-builder:v1.24-dev` | `v1.24-dev` | compile + test + lint | `1eaea9617b1c` | 610 findings (2 critical, 608 high) | 2026-04-10 |
-| `ghcr.io/gwshield/go-builder:v1.25` | `v1.25` | standard | `d459aec10a4c` | 220 findings (2 critical, 218 high) | 2026-04-10 |
+| `ghcr.io/gwshield/go-builder:v1.25` | `v1.25` | standard | `d459aec10a4c` | 225 findings (2 critical, 223 high) | 2026-04-10 |
 | `ghcr.io/gwshield/go-builder:v1.25-dev` | `v1.25-dev` | compile + test + lint | `262f1c03ce0f` | 344 findings (2 critical, 342 high) | 2026-04-09 |
 
 ### Python — reproducible wheel builds
