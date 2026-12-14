@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-14T06:08:13Z",
+  "last_updated": "2026-12-14T06:08:39Z",
   "images": {
     "traefik:v3.6.9": {
       "name": "traefik",
@@ -1071,7 +1071,7 @@
         "critical": 2,
         "high": 347,
         "scanner": "trivy",
-        "scanned_at": "2026-12-07T06:07:10Z"
+        "scanned_at": "2026-12-14T06:08:30Z"
       }
     },
     "valkey:v8.1.6-tls": {
