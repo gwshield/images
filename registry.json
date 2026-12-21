@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-21T06:05:52Z",
+  "last_updated": "2026-12-21T06:06:05Z",
   "images": {
     "traefik:v3.6.9": {
       "name": "traefik",
@@ -763,12 +763,12 @@
       },
       "promoted_at": "2026-04-09T16:54:34Z",
       "scan": {
-        "status": "clean",
-        "total": 0,
-        "critical": 0,
-        "high": 0,
+        "status": "findings",
+        "total": 35,
+        "critical": 2,
+        "high": 33,
         "scanner": "trivy",
-        "scanned_at": "2026-04-09T17:00:10Z"
+        "scanned_at": "2026-12-21T06:05:52Z"
       }
     },
     "haproxy:v3.1.16": {
