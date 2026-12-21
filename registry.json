@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-14T06:13:01Z",
+  "last_updated": "2026-12-21T06:05:52Z",
   "images": {
     "traefik:v3.6.9": {
       "name": "traefik",
@@ -829,7 +829,7 @@
         "critical": 0,
         "high": 0,
         "scanner": "trivy",
-        "scanned_at": "2026-09-28T06:08:59Z"
+        "scanned_at": "2026-12-21T06:05:43Z"
       }
     },
     "caddy:v2.11.2": {
