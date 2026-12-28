@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-21T06:11:45Z",
+  "last_updated": "2026-12-28T06:06:23Z",
   "images": {
     "traefik:v3.6.9": {
       "name": "traefik",
@@ -352,7 +352,7 @@
         "critical": 0,
         "high": 0,
         "scanner": "trivy",
-        "scanned_at": "2026-09-14T06:08:26Z"
+        "scanned_at": "2026-12-28T06:06:14Z"
       }
     },
     "redis:v7.4.8": {
